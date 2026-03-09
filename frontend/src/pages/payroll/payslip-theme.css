@@ -1,0 +1,41 @@
+.payslip-green-modal .ant-modal-content {
+  border: 1px solid #86efac;
+  box-shadow: 0 12px 28px rgba(22, 101, 52, 0.22);
+}
+
+.payslip-green-modal .ant-modal-header {
+  background: linear-gradient(90deg, #ecfdf5 0%, #f0fdf4 100%);
+  border-bottom: 1px solid #bbf7d0;
+}
+
+.payslip-green-modal .ant-modal-title {
+  color: #14532d;
+}
+
+.payslip-green-header {
+  background: linear-gradient(90deg, #dcfce7 0%, #f0fdf4 100%);
+  border: 1px solid #bbf7d0;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.payslip-green-modal .ant-descriptions-bordered .ant-descriptions-item-label {
+  background: #f0fdf4;
+  color: #14532d;
+}
+
+.payslip-green-modal .ant-descriptions-item-content {
+  color: #111111;
+  font-weight: 700;
+}
+
+.payslip-green-table .ant-table-thead > tr > th {
+  background: #14532d !important;
+  color: #f0fdf4 !important;
+  border-bottom: 1px solid #166534 !important;
+}
+
+.payslip-green-table .ant-table-tbody > tr > td {
+  color: #111111;
+  font-weight: 700;
+}

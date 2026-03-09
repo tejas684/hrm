@@ -1,0 +1,90 @@
+import {
+  UserOutlined,
+  TeamOutlined,
+  BankOutlined,
+  IdcardOutlined,
+  DollarOutlined,
+  ClockCircleOutlined,
+  DashboardOutlined,
+  SafetyCertificateOutlined,
+  ApartmentOutlined,
+  PartitionOutlined,
+  FundOutlined,
+  FileTextOutlined,
+  CalendarOutlined,
+  SwapOutlined,
+} from '@ant-design/icons';
+
+export default {
+  route: {
+    path: '/',
+    routes: [
+      { path: '/', name: 'Dashboard', icon: <DashboardOutlined /> },
+      {
+        path: '/auth',
+        name: 'Auth & Users',
+        icon: <SafetyCertificateOutlined />,
+        routes: [
+          { path: '/auth/users', name: 'Users', icon: <UserOutlined /> },
+          { path: '/auth/roles', name: 'Roles & Permissions', icon: <TeamOutlined /> },
+          { path: '/auth/operations', name: 'Auth Operations', icon: <SafetyCertificateOutlined /> },
+        ],
+      },
+      {
+        path: '/core-hr',
+        name: 'Core HR',
+        icon: <BankOutlined />,
+        routes: [
+          { path: '/core-hr/locations', name: 'Locations', icon: <BankOutlined /> },
+          { path: '/core-hr/departments', name: 'Departments', icon: <ApartmentOutlined /> },
+          { path: '/core-hr/designations', name: 'Designations', icon: <PartitionOutlined /> },
+          { path: '/core-hr/grades', name: 'Grades', icon: <FundOutlined /> },
+          { path: '/core-hr/cost-centers', name: 'Cost Centers', icon: <FundOutlined /> },
+          { path: '/core-hr/employees', name: 'Employees', icon: <IdcardOutlined /> },
+          { path: '/core-hr/employee-ops', name: 'Employee Ops', icon: <IdcardOutlined /> },
+          { path: '/core-hr/expiring-documents', name: 'Expiring Documents', icon: <FileTextOutlined /> },
+        ],
+      },
+      {
+        path: '/payroll',
+        name: 'Payroll',
+        icon: <DollarOutlined />,
+        routes: [
+          { path: '/payroll/pay-components', name: 'Pay Components', icon: <FileTextOutlined /> },
+          { path: '/payroll/payroll-runs', name: 'Payroll Runs', icon: <CalendarOutlined /> },
+          { path: '/payroll/salary-structures', name: 'Salary Structures', icon: <FundOutlined /> },
+          { path: '/payroll/payslips', name: 'Payslips', icon: <FileTextOutlined /> },
+          { path: '/payroll/salary-register', name: 'Salary Register', icon: <FileTextOutlined /> },
+          { path: '/payroll/statutory-config', name: 'Statutory & Tax', icon: <SafetyCertificateOutlined /> },
+        ],
+      },
+      {
+        path: '/time-attendance',
+        name: 'Time & Attendance',
+        icon: <ClockCircleOutlined />,
+        routes: [
+          { path: '/time-attendance/shifts', name: 'Shifts', icon: <ClockCircleOutlined /> },
+          { path: '/time-attendance/rosters', name: 'Shift Rosters', icon: <CalendarOutlined /> },
+          { path: '/time-attendance/attendance', name: 'Attendance', icon: <IdcardOutlined /> },
+          { path: '/time-attendance/leave-types', name: 'Leave Types', icon: <FileTextOutlined /> },
+          { path: '/time-attendance/leave-applications', name: 'Leave Applications', icon: <FileTextOutlined /> },
+          { path: '/time-attendance/ot-rules', name: 'OT Rules', icon: <ClockCircleOutlined /> },
+          { path: '/time-attendance/ot-requests', name: 'OT Requests', icon: <SwapOutlined /> },
+          { path: '/time-attendance/holidays', name: 'Holidays', icon: <CalendarOutlined /> },
+          { path: '/time-attendance/operations', name: 'TA Operations', icon: <ClockCircleOutlined /> },
+          { path: '/time-attendance/shift-swaps', name: 'Shift Swaps', icon: <SwapOutlined /> },
+        ],
+      },
+      {
+        path: '/system',
+        name: 'System',
+        icon: <SafetyCertificateOutlined />,
+        routes: [
+          { path: '/system/health', name: 'Health', icon: <SafetyCertificateOutlined /> },
+        ],
+      },
+    ],
+  },
+  locale: 'en-US',
+  siderWidth: 220,
+};

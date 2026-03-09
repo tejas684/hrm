@@ -1,0 +1,389 @@
+{
+  "meta": {
+    "company_name": "NexHR Technologies Pvt Ltd",
+    "generated_for": "React + Ant Design HRM Demo",
+    "currency": "INR",
+    "financial_year": "2025-26",
+    "notes": [
+      "References are linked by *_code fields for easy mapping.",
+      "All employee records include manager relationships for org chart testing.",
+      "Payroll run and payslip examples are included for March 2026."
+    ]
+  },
+  "company_locations": [
+    {
+      "code": "LOC-PUNE-HQ",
+      "name": "Pune HQ",
+      "address_line1": "A-Wing, Baner Business Park",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "411045",
+      "is_active": true
+    },
+    {
+      "code": "LOC-MUM-01",
+      "name": "Mumbai Office",
+      "address_line1": "Unit 14, Andheri Corporate Hub",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "country": "India",
+      "postal_code": "400053",
+      "is_active": true
+    },
+    {
+      "code": "LOC-BLR-01",
+      "name": "Bangalore Office",
+      "address_line1": "Tower 2, Outer Ring Tech Park",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "country": "India",
+      "postal_code": "560103",
+      "is_active": true
+    }
+  ],
+  "departments": [
+    {
+      "code": "DEP-CORP",
+      "name": "Corporate",
+      "parent_department_code": null,
+      "location_code": "LOC-PUNE-HQ",
+      "is_active": true
+    },
+    {
+      "code": "DEP-TECH",
+      "name": "Technology",
+      "parent_department_code": null,
+      "location_code": "LOC-PUNE-HQ",
+      "is_active": true
+    },
+    {
+      "code": "DEP-HR",
+      "name": "HR",
+      "parent_department_code": "DEP-CORP",
+      "location_code": "LOC-PUNE-HQ",
+      "is_active": true
+    },
+    {
+      "code": "DEP-ENG",
+      "name": "Engineering",
+      "parent_department_code": "DEP-TECH",
+      "location_code": "LOC-PUNE-HQ",
+      "is_active": true
+    },
+    {
+      "code": "DEP-FIN",
+      "name": "Finance",
+      "parent_department_code": "DEP-CORP",
+      "location_code": "LOC-MUM-01",
+      "is_active": true
+    },
+    {
+      "code": "DEP-SALES",
+      "name": "Sales",
+      "parent_department_code": "DEP-CORP",
+      "location_code": "LOC-MUM-01",
+      "is_active": true
+    },
+    {
+      "code": "DEP-MKT",
+      "name": "Marketing",
+      "parent_department_code": "DEP-CORP",
+      "location_code": "LOC-BLR-01",
+      "is_active": true
+    }
+  ],
+  "designations": [
+    {
+      "code": "DES-INT",
+      "title": "Intern",
+      "department_code": "DEP-ENG",
+      "level_rank": 1,
+      "is_active": true
+    },
+    {
+      "code": "DES-SE",
+      "title": "Software Engineer",
+      "department_code": "DEP-ENG",
+      "level_rank": 2,
+      "is_active": true
+    },
+    {
+      "code": "DES-SSE",
+      "title": "Senior Software Engineer",
+      "department_code": "DEP-ENG",
+      "level_rank": 3,
+      "is_active": true
+    },
+    {
+      "code": "DES-TL",
+      "title": "Team Lead",
+      "department_code": "DEP-ENG",
+      "level_rank": 4,
+      "is_active": true
+    },
+    {
+      "code": "DES-EM",
+      "title": "Engineering Manager",
+      "department_code": "DEP-ENG",
+      "level_rank": 5,
+      "is_active": true
+    },
+    {
+      "code": "DES-DIR",
+      "title": "Director",
+      "department_code": "DEP-TECH",
+      "level_rank": 6,
+      "is_active": true
+    },
+    {
+      "code": "DES-HRM",
+      "title": "HR Manager",
+      "department_code": "DEP-HR",
+      "level_rank": 5,
+      "is_active": true
+    },
+    {
+      "code": "DES-FA",
+      "title": "Finance Analyst",
+      "department_code": "DEP-FIN",
+      "level_rank": 3,
+      "is_active": true
+    },
+    {
+      "code": "DES-SM",
+      "title": "Sales Manager",
+      "department_code": "DEP-SALES",
+      "level_rank": 5,
+      "is_active": true
+    },
+    {
+      "code": "DES-MKTM",
+      "title": "Marketing Manager",
+      "department_code": "DEP-MKT",
+      "level_rank": 5,
+      "is_active": true
+    }
+  ],
+  "grades": [
+    { "code": "G1", "name": "Grade 1", "level_order": 1, "monthly_band_min": 18000, "monthly_band_max": 28000, "is_active": true },
+    { "code": "G2", "name": "Grade 2", "level_order": 2, "monthly_band_min": 28000, "monthly_band_max": 42000, "is_active": true },
+    { "code": "G3", "name": "Grade 3", "level_order": 3, "monthly_band_min": 42000, "monthly_band_max": 62000, "is_active": true },
+    { "code": "G4", "name": "Grade 4", "level_order": 4, "monthly_band_min": 62000, "monthly_band_max": 85000, "is_active": true },
+    { "code": "G5", "name": "Grade 5", "level_order": 5, "monthly_band_min": 85000, "monthly_band_max": 115000, "is_active": true },
+    { "code": "G6", "name": "Grade 6", "level_order": 6, "monthly_band_min": 115000, "monthly_band_max": 160000, "is_active": true }
+  ],
+  "cost_centers": [
+    { "code": "CC-HR-01", "name": "HR Operations", "department_code": "DEP-HR", "location_code": "LOC-PUNE-HQ", "is_active": true },
+    { "code": "CC-ENG-01", "name": "Engineering Platform", "department_code": "DEP-ENG", "location_code": "LOC-PUNE-HQ", "is_active": true },
+    { "code": "CC-SALES-01", "name": "Sales Growth", "department_code": "DEP-SALES", "location_code": "LOC-MUM-01", "is_active": true },
+    { "code": "CC-FIN-01", "name": "Finance Control", "department_code": "DEP-FIN", "location_code": "LOC-MUM-01", "is_active": true },
+    { "code": "CC-MKT-01", "name": "Marketing Campaigns", "department_code": "DEP-MKT", "location_code": "LOC-BLR-01", "is_active": true }
+  ],
+  "employees": [
+    { "employee_code": "EMP0001", "first_name": "Ravi", "last_name": "Deshmukh", "email": "ravi.deshmukh@nexhr.demo", "phone": "9000000001", "join_date": "2018-04-16", "employment_type": "full_time", "department_code": "DEP-TECH", "designation_code": "DES-DIR", "grade_code": "G6", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-ENG-01", "manager_employee_code": null },
+    { "employee_code": "EMP0002", "first_name": "Priya", "last_name": "Kulkarni", "email": "priya.kulkarni@nexhr.demo", "phone": "9000000002", "join_date": "2019-06-03", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-EM", "grade_code": "G5", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0001" },
+    { "employee_code": "EMP0003", "first_name": "Tanvi", "last_name": "Bhosale", "email": "tanvi.bhosale@nexhr.demo", "phone": "9000000003", "join_date": "2020-01-20", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-EM", "grade_code": "G5", "location_code": "LOC-BLR-01", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0001" },
+    { "employee_code": "EMP0004", "first_name": "Amit", "last_name": "Shah", "email": "amit.shah@nexhr.demo", "phone": "9000000004", "join_date": "2020-09-14", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-TL", "grade_code": "G4", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0002" },
+    { "employee_code": "EMP0005", "first_name": "Pooja", "last_name": "Nair", "email": "pooja.nair@nexhr.demo", "phone": "9000000005", "join_date": "2021-02-10", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-TL", "grade_code": "G4", "location_code": "LOC-BLR-01", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0003" },
+    { "employee_code": "EMP0006", "first_name": "Sneha", "last_name": "Iyer", "email": "sneha.iyer@nexhr.demo", "phone": "9000000006", "join_date": "2021-06-21", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-SSE", "grade_code": "G3", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0004" },
+    { "employee_code": "EMP0007", "first_name": "Arjun", "last_name": "Rao", "email": "arjun.rao@nexhr.demo", "phone": "9000000007", "join_date": "2021-08-09", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-SSE", "grade_code": "G3", "location_code": "LOC-BLR-01", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0005" },
+    { "employee_code": "EMP0008", "first_name": "Isha", "last_name": "Kapoor", "email": "isha.kapoor@nexhr.demo", "phone": "9000000008", "join_date": "2022-01-17", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0004" },
+    { "employee_code": "EMP0009", "first_name": "Nikhil", "last_name": "Verma", "email": "nikhil.verma@nexhr.demo", "phone": "9000000009", "join_date": "2022-03-07", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-BLR-01", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0005" },
+    { "employee_code": "EMP0010", "first_name": "Meera", "last_name": "Singh", "email": "meera.singh@nexhr.demo", "phone": "9000000010", "join_date": "2022-07-25", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-MUM-01", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0004" },
+    { "employee_code": "EMP0011", "first_name": "Rahul", "last_name": "Joshi", "email": "rahul.joshi@nexhr.demo", "phone": "9000000011", "join_date": "2024-05-06", "employment_type": "intern", "department_code": "DEP-ENG", "designation_code": "DES-INT", "grade_code": "G1", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0008" },
+    { "employee_code": "EMP0012", "first_name": "Karan", "last_name": "Mehta", "email": "karan.mehta@nexhr.demo", "phone": "9000000012", "join_date": "2023-11-13", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-MUM-01", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0005" },
+    { "employee_code": "EMP0013", "first_name": "Neha", "last_name": "Patil", "email": "neha.patil@nexhr.demo", "phone": "9000000013", "join_date": "2023-03-20", "employment_type": "full_time", "department_code": "DEP-ENG", "designation_code": "DES-SSE", "grade_code": "G3", "location_code": "LOC-BLR-01", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0005" },
+    { "employee_code": "EMP0014", "first_name": "Vikram", "last_name": "Gupta", "email": "vikram.gupta@nexhr.demo", "phone": "9000000014", "join_date": "2022-10-03", "employment_type": "contract", "department_code": "DEP-ENG", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-ENG-01", "manager_employee_code": "EMP0004" },
+    { "employee_code": "EMP0015", "first_name": "Asha", "last_name": "Kulkarni", "email": "asha.kulkarni@nexhr.demo", "phone": "9000000015", "join_date": "2019-04-22", "employment_type": "full_time", "department_code": "DEP-HR", "designation_code": "DES-HRM", "grade_code": "G5", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-HR-01", "manager_employee_code": null },
+    { "employee_code": "EMP0016", "first_name": "Mohit", "last_name": "Jadhav", "email": "mohit.jadhav@nexhr.demo", "phone": "9000000016", "join_date": "2021-01-18", "employment_type": "full_time", "department_code": "DEP-HR", "designation_code": "DES-TL", "grade_code": "G4", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-HR-01", "manager_employee_code": "EMP0015" },
+    { "employee_code": "EMP0017", "first_name": "Ritu", "last_name": "Sharma", "email": "ritu.sharma@nexhr.demo", "phone": "9000000017", "join_date": "2022-06-27", "employment_type": "full_time", "department_code": "DEP-HR", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-MUM-01", "cost_center_code": "CC-HR-01", "manager_employee_code": "EMP0016" },
+    { "employee_code": "EMP0018", "first_name": "Sagar", "last_name": "Pawar", "email": "sagar.pawar@nexhr.demo", "phone": "9000000018", "join_date": "2023-02-06", "employment_type": "full_time", "department_code": "DEP-HR", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-BLR-01", "cost_center_code": "CC-HR-01", "manager_employee_code": "EMP0016" },
+    { "employee_code": "EMP0019", "first_name": "Deepali", "last_name": "More", "email": "deepali.more@nexhr.demo", "phone": "9000000019", "join_date": "2024-01-08", "employment_type": "intern", "department_code": "DEP-HR", "designation_code": "DES-INT", "grade_code": "G1", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-HR-01", "manager_employee_code": "EMP0016" },
+    { "employee_code": "EMP0020", "first_name": "Manish", "last_name": "Agarwal", "email": "manish.agarwal@nexhr.demo", "phone": "9000000020", "join_date": "2020-08-31", "employment_type": "full_time", "department_code": "DEP-FIN", "designation_code": "DES-SM", "grade_code": "G5", "location_code": "LOC-MUM-01", "cost_center_code": "CC-FIN-01", "manager_employee_code": null },
+    { "employee_code": "EMP0021", "first_name": "Shreya", "last_name": "Nene", "email": "shreya.nene@nexhr.demo", "phone": "9000000021", "join_date": "2021-05-03", "employment_type": "full_time", "department_code": "DEP-FIN", "designation_code": "DES-FA", "grade_code": "G3", "location_code": "LOC-MUM-01", "cost_center_code": "CC-FIN-01", "manager_employee_code": "EMP0020" },
+    { "employee_code": "EMP0022", "first_name": "Akshay", "last_name": "Gadgil", "email": "akshay.gadgil@nexhr.demo", "phone": "9000000022", "join_date": "2022-11-14", "employment_type": "full_time", "department_code": "DEP-FIN", "designation_code": "DES-FA", "grade_code": "G3", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-FIN-01", "manager_employee_code": "EMP0020" },
+    { "employee_code": "EMP0023", "first_name": "Farah", "last_name": "Khan", "email": "farah.khan@nexhr.demo", "phone": "9000000023", "join_date": "2023-08-21", "employment_type": "full_time", "department_code": "DEP-FIN", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-BLR-01", "cost_center_code": "CC-FIN-01", "manager_employee_code": "EMP0021" },
+    { "employee_code": "EMP0024", "first_name": "Rohan", "last_name": "Bendre", "email": "rohan.bendre@nexhr.demo", "phone": "9000000024", "join_date": "2019-10-07", "employment_type": "full_time", "department_code": "DEP-SALES", "designation_code": "DES-SM", "grade_code": "G5", "location_code": "LOC-MUM-01", "cost_center_code": "CC-SALES-01", "manager_employee_code": null },
+    { "employee_code": "EMP0025", "first_name": "Komal", "last_name": "Rane", "email": "komal.rane@nexhr.demo", "phone": "9000000025", "join_date": "2021-02-15", "employment_type": "full_time", "department_code": "DEP-SALES", "designation_code": "DES-TL", "grade_code": "G4", "location_code": "LOC-MUM-01", "cost_center_code": "CC-SALES-01", "manager_employee_code": "EMP0024" },
+    { "employee_code": "EMP0026", "first_name": "Aditya", "last_name": "Naik", "email": "aditya.naik@nexhr.demo", "phone": "9000000026", "join_date": "2022-04-11", "employment_type": "full_time", "department_code": "DEP-SALES", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-PUNE-HQ", "cost_center_code": "CC-SALES-01", "manager_employee_code": "EMP0025" },
+    { "employee_code": "EMP0027", "first_name": "Minal", "last_name": "Sawant", "email": "minal.sawant@nexhr.demo", "phone": "9000000027", "join_date": "2023-01-09", "employment_type": "full_time", "department_code": "DEP-SALES", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-BLR-01", "cost_center_code": "CC-SALES-01", "manager_employee_code": "EMP0025" },
+    { "employee_code": "EMP0028", "first_name": "Gaurav", "last_name": "Bhasin", "email": "gaurav.bhasin@nexhr.demo", "phone": "9000000028", "join_date": "2020-12-14", "employment_type": "full_time", "department_code": "DEP-MKT", "designation_code": "DES-MKTM", "grade_code": "G5", "location_code": "LOC-BLR-01", "cost_center_code": "CC-MKT-01", "manager_employee_code": null },
+    { "employee_code": "EMP0029", "first_name": "Nisha", "last_name": "Salvi", "email": "nisha.salvi@nexhr.demo", "phone": "9000000029", "join_date": "2022-07-04", "employment_type": "full_time", "department_code": "DEP-MKT", "designation_code": "DES-SSE", "grade_code": "G3", "location_code": "LOC-BLR-01", "cost_center_code": "CC-MKT-01", "manager_employee_code": "EMP0028" },
+    { "employee_code": "EMP0030", "first_name": "Harsh", "last_name": "Madaan", "email": "harsh.madaan@nexhr.demo", "phone": "9000000030", "join_date": "2024-02-12", "employment_type": "intern", "department_code": "DEP-MKT", "designation_code": "DES-INT", "grade_code": "G1", "location_code": "LOC-MUM-01", "cost_center_code": "CC-MKT-01", "manager_employee_code": "EMP0029" }
+  ],
+  "employee_job_history": [
+    { "employee_code": "EMP0008", "effective_from": "2022-01-17", "effective_to": "2024-01-31", "department_code": "DEP-ENG", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-PUNE-HQ", "remarks": "Joined as Software Engineer" },
+    { "employee_code": "EMP0008", "effective_from": "2024-02-01", "effective_to": null, "department_code": "DEP-ENG", "designation_code": "DES-SSE", "grade_code": "G3", "location_code": "LOC-PUNE-HQ", "remarks": "Promoted to Senior Software Engineer" },
+    { "employee_code": "EMP0016", "effective_from": "2021-01-18", "effective_to": "2023-06-30", "department_code": "DEP-HR", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-PUNE-HQ", "remarks": "HR Executive role" },
+    { "employee_code": "EMP0016", "effective_from": "2023-07-01", "effective_to": null, "department_code": "DEP-HR", "designation_code": "DES-TL", "grade_code": "G4", "location_code": "LOC-PUNE-HQ", "remarks": "Promoted to HR Team Lead" },
+    { "employee_code": "EMP0025", "effective_from": "2021-02-15", "effective_to": "2024-03-31", "department_code": "DEP-SALES", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-MUM-01", "remarks": "Senior Sales Executive" },
+    { "employee_code": "EMP0025", "effective_from": "2024-04-01", "effective_to": null, "department_code": "DEP-SALES", "designation_code": "DES-TL", "grade_code": "G4", "location_code": "LOC-MUM-01", "remarks": "Promoted to Team Lead - Sales" },
+    { "employee_code": "EMP0029", "effective_from": "2022-07-04", "effective_to": "2025-01-31", "department_code": "DEP-MKT", "designation_code": "DES-SE", "grade_code": "G2", "location_code": "LOC-BLR-01", "remarks": "Campaign Specialist" },
+    { "employee_code": "EMP0029", "effective_from": "2025-02-01", "effective_to": null, "department_code": "DEP-MKT", "designation_code": "DES-SSE", "grade_code": "G3", "location_code": "LOC-BLR-01", "remarks": "Promoted to Senior Marketing Specialist" }
+  ],
+  "employee_documents": [
+    { "employee_code": "EMP0004", "document_type": "offer_letter", "document_name": "Offer Letter", "file_url": "https://demo-docs.nexhr.local/EMP0004/offer-letter.pdf", "is_verified": true },
+    { "employee_code": "EMP0004", "document_type": "id_proof", "document_name": "PAN Card", "file_url": "https://demo-docs.nexhr.local/EMP0004/pan-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0004", "document_type": "id_proof", "document_name": "Aadhaar Card", "file_url": "https://demo-docs.nexhr.local/EMP0004/aadhaar-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0004", "document_type": "profile", "document_name": "Resume", "file_url": "https://demo-docs.nexhr.local/EMP0004/resume.pdf", "is_verified": true },
+    { "employee_code": "EMP0015", "document_type": "offer_letter", "document_name": "Offer Letter", "file_url": "https://demo-docs.nexhr.local/EMP0015/offer-letter.pdf", "is_verified": true },
+    { "employee_code": "EMP0015", "document_type": "id_proof", "document_name": "PAN Card", "file_url": "https://demo-docs.nexhr.local/EMP0015/pan-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0015", "document_type": "id_proof", "document_name": "Aadhaar Card", "file_url": "https://demo-docs.nexhr.local/EMP0015/aadhaar-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0015", "document_type": "profile", "document_name": "Resume", "file_url": "https://demo-docs.nexhr.local/EMP0015/resume.pdf", "is_verified": true },
+    { "employee_code": "EMP0020", "document_type": "offer_letter", "document_name": "Offer Letter", "file_url": "https://demo-docs.nexhr.local/EMP0020/offer-letter.pdf", "is_verified": true },
+    { "employee_code": "EMP0020", "document_type": "id_proof", "document_name": "PAN Card", "file_url": "https://demo-docs.nexhr.local/EMP0020/pan-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0020", "document_type": "id_proof", "document_name": "Aadhaar Card", "file_url": "https://demo-docs.nexhr.local/EMP0020/aadhaar-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0020", "document_type": "profile", "document_name": "Resume", "file_url": "https://demo-docs.nexhr.local/EMP0020/resume.pdf", "is_verified": true },
+    { "employee_code": "EMP0024", "document_type": "offer_letter", "document_name": "Offer Letter", "file_url": "https://demo-docs.nexhr.local/EMP0024/offer-letter.pdf", "is_verified": true },
+    { "employee_code": "EMP0024", "document_type": "id_proof", "document_name": "PAN Card", "file_url": "https://demo-docs.nexhr.local/EMP0024/pan-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0024", "document_type": "id_proof", "document_name": "Aadhaar Card", "file_url": "https://demo-docs.nexhr.local/EMP0024/aadhaar-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0024", "document_type": "profile", "document_name": "Resume", "file_url": "https://demo-docs.nexhr.local/EMP0024/resume.pdf", "is_verified": true },
+    { "employee_code": "EMP0028", "document_type": "offer_letter", "document_name": "Offer Letter", "file_url": "https://demo-docs.nexhr.local/EMP0028/offer-letter.pdf", "is_verified": true },
+    { "employee_code": "EMP0028", "document_type": "id_proof", "document_name": "PAN Card", "file_url": "https://demo-docs.nexhr.local/EMP0028/pan-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0028", "document_type": "id_proof", "document_name": "Aadhaar Card", "file_url": "https://demo-docs.nexhr.local/EMP0028/aadhaar-card.pdf", "is_verified": true },
+    { "employee_code": "EMP0028", "document_type": "profile", "document_name": "Resume", "file_url": "https://demo-docs.nexhr.local/EMP0028/resume.pdf", "is_verified": true }
+  ],
+  "payroll_module": {
+    "pay_components": [
+      { "code": "BASIC", "name": "Basic", "type": "earning", "is_statutory": false, "taxable": true, "default_percent": 50, "is_active": true },
+      { "code": "HRA", "name": "HRA", "type": "earning", "is_statutory": false, "taxable": true, "default_percent": 20, "is_active": true },
+      { "code": "BONUS", "name": "Performance Bonus", "type": "earning", "is_statutory": false, "taxable": true, "default_percent": 10, "is_active": true },
+      { "code": "PF", "name": "Provident Fund", "type": "deduction", "is_statutory": true, "taxable": false, "default_percent": 12, "is_active": true },
+      { "code": "TAX", "name": "Income Tax", "type": "deduction", "is_statutory": true, "taxable": false, "default_percent": 10, "is_active": true }
+    ],
+    "employee_salary_structures": [
+      { "employee_code": "EMP0001", "effective_from": "2026-01-01", "monthly_ctc": 130000, "components": { "BASIC": 65000, "HRA": 26000, "BONUS": 13000, "PF": 7800, "TAX": 18000 } },
+      { "employee_code": "EMP0002", "effective_from": "2026-01-01", "monthly_ctc": 95000, "components": { "BASIC": 47500, "HRA": 19000, "BONUS": 9000, "PF": 5700, "TAX": 10500 } },
+      { "employee_code": "EMP0003", "effective_from": "2026-01-01", "monthly_ctc": 95000, "components": { "BASIC": 47500, "HRA": 19000, "BONUS": 9000, "PF": 5700, "TAX": 10500 } },
+      { "employee_code": "EMP0004", "effective_from": "2026-01-01", "monthly_ctc": 70000, "components": { "BASIC": 35000, "HRA": 14000, "BONUS": 6000, "PF": 4200, "TAX": 6200 } },
+      { "employee_code": "EMP0005", "effective_from": "2026-01-01", "monthly_ctc": 70000, "components": { "BASIC": 35000, "HRA": 14000, "BONUS": 6000, "PF": 4200, "TAX": 6200 } },
+      { "employee_code": "EMP0006", "effective_from": "2026-01-01", "monthly_ctc": 50000, "components": { "BASIC": 25000, "HRA": 10000, "BONUS": 4000, "PF": 3000, "TAX": 3200 } },
+      { "employee_code": "EMP0007", "effective_from": "2026-01-01", "monthly_ctc": 50000, "components": { "BASIC": 25000, "HRA": 10000, "BONUS": 4000, "PF": 3000, "TAX": 3200 } },
+      { "employee_code": "EMP0008", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0009", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0010", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0011", "effective_from": "2026-01-01", "monthly_ctc": 22000, "components": { "BASIC": 11000, "HRA": 4400, "BONUS": 1500, "PF": 1320, "TAX": 200 } },
+      { "employee_code": "EMP0012", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0013", "effective_from": "2026-01-01", "monthly_ctc": 50000, "components": { "BASIC": 25000, "HRA": 10000, "BONUS": 4000, "PF": 3000, "TAX": 3200 } },
+      { "employee_code": "EMP0014", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0015", "effective_from": "2026-01-01", "monthly_ctc": 95000, "components": { "BASIC": 47500, "HRA": 19000, "BONUS": 9000, "PF": 5700, "TAX": 10500 } },
+      { "employee_code": "EMP0016", "effective_from": "2026-01-01", "monthly_ctc": 70000, "components": { "BASIC": 35000, "HRA": 14000, "BONUS": 6000, "PF": 4200, "TAX": 6200 } },
+      { "employee_code": "EMP0017", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0018", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0019", "effective_from": "2026-01-01", "monthly_ctc": 22000, "components": { "BASIC": 11000, "HRA": 4400, "BONUS": 1500, "PF": 1320, "TAX": 200 } },
+      { "employee_code": "EMP0020", "effective_from": "2026-01-01", "monthly_ctc": 95000, "components": { "BASIC": 47500, "HRA": 19000, "BONUS": 9000, "PF": 5700, "TAX": 10500 } },
+      { "employee_code": "EMP0021", "effective_from": "2026-01-01", "monthly_ctc": 50000, "components": { "BASIC": 25000, "HRA": 10000, "BONUS": 4000, "PF": 3000, "TAX": 3200 } },
+      { "employee_code": "EMP0022", "effective_from": "2026-01-01", "monthly_ctc": 50000, "components": { "BASIC": 25000, "HRA": 10000, "BONUS": 4000, "PF": 3000, "TAX": 3200 } },
+      { "employee_code": "EMP0023", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0024", "effective_from": "2026-01-01", "monthly_ctc": 95000, "components": { "BASIC": 47500, "HRA": 19000, "BONUS": 9000, "PF": 5700, "TAX": 10500 } },
+      { "employee_code": "EMP0025", "effective_from": "2026-01-01", "monthly_ctc": 70000, "components": { "BASIC": 35000, "HRA": 14000, "BONUS": 6000, "PF": 4200, "TAX": 6200 } },
+      { "employee_code": "EMP0026", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0027", "effective_from": "2026-01-01", "monthly_ctc": 35000, "components": { "BASIC": 17500, "HRA": 7000, "BONUS": 2500, "PF": 2100, "TAX": 1200 } },
+      { "employee_code": "EMP0028", "effective_from": "2026-01-01", "monthly_ctc": 95000, "components": { "BASIC": 47500, "HRA": 19000, "BONUS": 9000, "PF": 5700, "TAX": 10500 } },
+      { "employee_code": "EMP0029", "effective_from": "2026-01-01", "monthly_ctc": 50000, "components": { "BASIC": 25000, "HRA": 10000, "BONUS": 4000, "PF": 3000, "TAX": 3200 } },
+      { "employee_code": "EMP0030", "effective_from": "2026-01-01", "monthly_ctc": 22000, "components": { "BASIC": 11000, "HRA": 4400, "BONUS": 1500, "PF": 1320, "TAX": 200 } }
+    ],
+    "payroll_runs": [
+      { "run_code": "PR-2026-03", "month": 3, "year": 2026, "status": "finalized", "run_date": "2026-03-31", "finalized_at": "2026-03-31T18:30:00Z" }
+    ],
+    "payroll_run_employees": [
+      { "run_code": "PR-2026-03", "employee_code": "EMP0001", "working_days": 31, "present_days": 30, "gross_earnings": 104000, "total_deductions": 25800, "net_pay": 78200, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0002", "working_days": 31, "present_days": 29, "gross_earnings": 75500, "total_deductions": 16200, "net_pay": 59300, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0003", "working_days": 31, "present_days": 30, "gross_earnings": 75500, "total_deductions": 16200, "net_pay": 59300, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0004", "working_days": 31, "present_days": 28, "gross_earnings": 55000, "total_deductions": 10400, "net_pay": 44600, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0005", "working_days": 31, "present_days": 29, "gross_earnings": 55000, "total_deductions": 10400, "net_pay": 44600, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0006", "working_days": 31, "present_days": 30, "gross_earnings": 39000, "total_deductions": 6200, "net_pay": 32800, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0015", "working_days": 31, "present_days": 31, "gross_earnings": 75500, "total_deductions": 16200, "net_pay": 59300, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0016", "working_days": 31, "present_days": 29, "gross_earnings": 55000, "total_deductions": 10400, "net_pay": 44600, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0020", "working_days": 31, "present_days": 30, "gross_earnings": 75500, "total_deductions": 16200, "net_pay": 59300, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0024", "working_days": 31, "present_days": 30, "gross_earnings": 75500, "total_deductions": 16200, "net_pay": 59300, "status": "calculated" },
+      { "run_code": "PR-2026-03", "employee_code": "EMP0028", "working_days": 31, "present_days": 30, "gross_earnings": 75500, "total_deductions": 16200, "net_pay": 59300, "status": "calculated" }
+    ],
+    "payslip_examples": [
+      {
+        "run_code": "PR-2026-03",
+        "employee_code": "EMP0002",
+        "line_items": [
+          { "component_code": "BASIC", "component_type": "earning", "amount": 47500 },
+          { "component_code": "HRA", "component_type": "earning", "amount": 19000 },
+          { "component_code": "BONUS", "component_type": "earning", "amount": 9000 },
+          { "component_code": "PF", "component_type": "deduction", "amount": 5700 },
+          { "component_code": "TAX", "component_type": "deduction", "amount": 10500 }
+        ]
+      },
+      {
+        "run_code": "PR-2026-03",
+        "employee_code": "EMP0006",
+        "line_items": [
+          { "component_code": "BASIC", "component_type": "earning", "amount": 25000 },
+          { "component_code": "HRA", "component_type": "earning", "amount": 10000 },
+          { "component_code": "BONUS", "component_type": "earning", "amount": 4000 },
+          { "component_code": "PF", "component_type": "deduction", "amount": 3000 },
+          { "component_code": "TAX", "component_type": "deduction", "amount": 3200 }
+        ]
+      },
+      {
+        "run_code": "PR-2026-03",
+        "employee_code": "EMP0011",
+        "line_items": [
+          { "component_code": "BASIC", "component_type": "earning", "amount": 11000 },
+          { "component_code": "HRA", "component_type": "earning", "amount": 4400 },
+          { "component_code": "BONUS", "component_type": "earning", "amount": 1500 },
+          { "component_code": "PF", "component_type": "deduction", "amount": 1320 },
+          { "component_code": "TAX", "component_type": "deduction", "amount": 200 }
+        ]
+      }
+    ]
+  },
+  "time_attendance_module": {
+    "shifts": [
+      { "code": "SHIFT-GEN", "name": "General Shift", "start_time": "09:00:00", "end_time": "18:00:00", "break_minutes": 60, "grace_in_minutes": 10, "grace_out_minutes": 10, "is_night_shift": false, "is_active": true },
+      { "code": "SHIFT-NGT", "name": "Night Shift", "start_time": "21:00:00", "end_time": "06:00:00", "break_minutes": 45, "grace_in_minutes": 10, "grace_out_minutes": 10, "is_night_shift": true, "is_active": true }
+    ],
+    "attendance_punch_data": [
+      { "employee_code": "EMP0006", "date": "2026-03-03", "shift_code": "SHIFT-GEN", "check_in": "2026-03-03T09:08:00+05:30", "check_out": "2026-03-03T18:12:00+05:30", "working_minutes": 544, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 12, "status": "present" },
+      { "employee_code": "EMP0006", "date": "2026-03-04", "shift_code": "SHIFT-GEN", "check_in": "2026-03-04T09:14:00+05:30", "check_out": "2026-03-04T18:03:00+05:30", "working_minutes": 529, "late_minutes": 4, "early_out_minutes": 0, "ot_minutes": 0, "status": "present" },
+      { "employee_code": "EMP0006", "date": "2026-03-05", "shift_code": "SHIFT-GEN", "check_in": "2026-03-05T09:01:00+05:30", "check_out": "2026-03-05T18:20:00+05:30", "working_minutes": 559, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 20, "status": "present" },
+      { "employee_code": "EMP0007", "date": "2026-03-03", "shift_code": "SHIFT-NGT", "check_in": "2026-03-03T21:02:00+05:30", "check_out": "2026-03-04T06:05:00+05:30", "working_minutes": 498, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 5, "status": "present" },
+      { "employee_code": "EMP0007", "date": "2026-03-04", "shift_code": "SHIFT-NGT", "check_in": "2026-03-04T21:18:00+05:30", "check_out": "2026-03-05T06:00:00+05:30", "working_minutes": 492, "late_minutes": 8, "early_out_minutes": 0, "ot_minutes": 0, "status": "present" },
+      { "employee_code": "EMP0007", "date": "2026-03-05", "shift_code": "SHIFT-NGT", "check_in": "2026-03-05T21:06:00+05:30", "check_out": "2026-03-06T06:20:00+05:30", "working_minutes": 524, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 20, "status": "present" },
+      { "employee_code": "EMP0017", "date": "2026-03-03", "shift_code": "SHIFT-GEN", "check_in": "2026-03-03T09:11:00+05:30", "check_out": "2026-03-03T17:58:00+05:30", "working_minutes": 527, "late_minutes": 1, "early_out_minutes": 2, "ot_minutes": 0, "status": "present" },
+      { "employee_code": "EMP0017", "date": "2026-03-04", "shift_code": "SHIFT-GEN", "check_in": "2026-03-04T08:57:00+05:30", "check_out": "2026-03-04T18:15:00+05:30", "working_minutes": 558, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 15, "status": "present" },
+      { "employee_code": "EMP0017", "date": "2026-03-05", "shift_code": "SHIFT-GEN", "check_in": "2026-03-05T09:05:00+05:30", "check_out": "2026-03-05T18:02:00+05:30", "working_minutes": 537, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 2, "status": "present" },
+      { "employee_code": "EMP0021", "date": "2026-03-03", "shift_code": "SHIFT-GEN", "check_in": "2026-03-03T09:20:00+05:30", "check_out": "2026-03-03T18:00:00+05:30", "working_minutes": 520, "late_minutes": 10, "early_out_minutes": 0, "ot_minutes": 0, "status": "present" },
+      { "employee_code": "EMP0021", "date": "2026-03-04", "shift_code": "SHIFT-GEN", "check_in": "2026-03-04T09:04:00+05:30", "check_out": "2026-03-04T18:08:00+05:30", "working_minutes": 544, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 8, "status": "present" },
+      { "employee_code": "EMP0021", "date": "2026-03-05", "shift_code": "SHIFT-GEN", "check_in": "2026-03-05T09:09:00+05:30", "check_out": "2026-03-05T18:04:00+05:30", "working_minutes": 535, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 4, "status": "present" },
+      { "employee_code": "EMP0026", "date": "2026-03-03", "shift_code": "SHIFT-GEN", "check_in": "2026-03-03T09:03:00+05:30", "check_out": "2026-03-03T18:11:00+05:30", "working_minutes": 548, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 11, "status": "present" },
+      { "employee_code": "EMP0026", "date": "2026-03-04", "shift_code": "SHIFT-GEN", "check_in": "2026-03-04T09:16:00+05:30", "check_out": "2026-03-04T17:59:00+05:30", "working_minutes": 523, "late_minutes": 6, "early_out_minutes": 1, "ot_minutes": 0, "status": "present" },
+      { "employee_code": "EMP0026", "date": "2026-03-05", "shift_code": "SHIFT-GEN", "check_in": "2026-03-05T09:00:00+05:30", "check_out": "2026-03-05T18:22:00+05:30", "working_minutes": 562, "late_minutes": 0, "early_out_minutes": 0, "ot_minutes": 22, "status": "present" }
+    ],
+    "leave_types": [
+      { "code": "CL", "name": "Casual Leave", "is_paid": true, "max_days_per_year": 12, "carry_forward_days": 0, "encashable": false },
+      { "code": "SL", "name": "Sick Leave", "is_paid": true, "max_days_per_year": 12, "carry_forward_days": 0, "encashable": false },
+      { "code": "EL", "name": "Earned Leave", "is_paid": true, "max_days_per_year": 15, "carry_forward_days": 10, "encashable": true }
+    ],
+    "leave_applications": [
+      { "employee_code": "EMP0008", "leave_type_code": "CL", "from_date": "2026-03-11", "to_date": "2026-03-11", "total_days": 1, "reason": "Personal work", "status": "approved" },
+      { "employee_code": "EMP0009", "leave_type_code": "SL", "from_date": "2026-03-13", "to_date": "2026-03-14", "total_days": 2, "reason": "Viral fever", "status": "approved" },
+      { "employee_code": "EMP0011", "leave_type_code": "CL", "from_date": "2026-03-18", "to_date": "2026-03-18", "total_days": 1, "reason": "College exam", "status": "approved" },
+      { "employee_code": "EMP0017", "leave_type_code": "EL", "from_date": "2026-03-25", "to_date": "2026-03-27", "total_days": 3, "reason": "Family function", "status": "pending" },
+      { "employee_code": "EMP0018", "leave_type_code": "CL", "from_date": "2026-03-21", "to_date": "2026-03-21", "total_days": 1, "reason": "Bank work", "status": "approved" },
+      { "employee_code": "EMP0021", "leave_type_code": "SL", "from_date": "2026-03-08", "to_date": "2026-03-08", "total_days": 1, "reason": "Migraine", "status": "approved" },
+      { "employee_code": "EMP0022", "leave_type_code": "CL", "from_date": "2026-03-29", "to_date": "2026-03-29", "total_days": 1, "reason": "Travel", "status": "approved" },
+      { "employee_code": "EMP0026", "leave_type_code": "EL", "from_date": "2026-03-15", "to_date": "2026-03-16", "total_days": 2, "reason": "Outstation visit", "status": "approved" },
+      { "employee_code": "EMP0029", "leave_type_code": "CL", "from_date": "2026-03-22", "to_date": "2026-03-22", "total_days": 1, "reason": "Personal errand", "status": "rejected" },
+      { "employee_code": "EMP0030", "leave_type_code": "SL", "from_date": "2026-03-10", "to_date": "2026-03-10", "total_days": 1, "reason": "Cold and fever", "status": "approved" }
+    ],
+    "company_holidays": [
+      { "location_code": "LOC-PUNE-HQ", "date": "2026-01-26", "name": "Republic Day", "is_optional": false },
+      { "location_code": "LOC-MUM-01", "date": "2026-01-26", "name": "Republic Day", "is_optional": false },
+      { "location_code": "LOC-BLR-01", "date": "2026-01-26", "name": "Republic Day", "is_optional": false },
+      { "location_code": "LOC-PUNE-HQ", "date": "2026-03-14", "name": "Holi", "is_optional": false },
+      { "location_code": "LOC-MUM-01", "date": "2026-03-14", "name": "Holi", "is_optional": false },
+      { "location_code": "LOC-BLR-01", "date": "2026-08-15", "name": "Independence Day", "is_optional": false },
+      { "location_code": "LOC-PUNE-HQ", "date": "2026-10-20", "name": "Diwali", "is_optional": false },
+      { "location_code": "LOC-MUM-01", "date": "2026-12-25", "name": "Christmas", "is_optional": true }
+    ]
+  }
+}

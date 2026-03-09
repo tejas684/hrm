@@ -1,0 +1,334 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Main content area – soft gradient + subtle dot pattern */
+.app-content {
+  min-height: 100%;
+  padding: 28px;
+  background: linear-gradient(160deg, #e8ecf2 0%, #eef2f7 50%, #e8ecf2 100%);
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(99, 102, 241, 0.06) 1px, transparent 0);
+  background-size: 24px 24px;
+  background-position: 0 0, 12px 12px;
+}
+
+/* Use full viewport width in all modules (no centered fixed container) */
+.ant-pro-layout .ant-pro-grid-content {
+  max-width: none !important;
+  width: 100% !important;
+}
+
+.ant-pro-layout .ant-pro-page-container-children-container {
+  max-width: none !important;
+  width: 100% !important;
+}
+
+.ant-pro-layout .ant-pro-page-container {
+  margin-inline: 0 !important;
+}
+
+/* Card entrance animation – staggered fade + slide up */
+@keyframes cardEntrance {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card-entrance {
+  animation: cardEntrance 0.5s ease-out backwards;
+}
+
+/* Cards & table containers – soft off-white (no harsh white), shadow */
+.app-content .ant-pro-card,
+.app-content .ant-card {
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  background: #fafbfc;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.app-content .ant-pro-card:hover,
+.app-content .ant-card.ant-card-hoverable:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(99, 102, 241, 0.08);
+  transform: translateY(-2px);
+}
+
+.app-content .dashboard-card.ant-card-hoverable:hover {
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12), 0 4px 12px rgba(99, 102, 241, 0.12);
+}
+
+.app-content .ant-table-wrapper {
+  border-radius: 0 0 14px 14px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #16a34a #dcfce7;
+}
+
+.app-content .ant-table {
+  border-radius: 0 0 14px 14px;
+}
+
+/* Keep tables usable at 100% zoom by allowing horizontal scroll */
+.app-content .ant-table-wrapper .ant-table-container,
+.app-content .ant-table-wrapper .ant-table-content {
+  overflow-x: auto;
+}
+
+.app-content .ant-table-wrapper .ant-table-content {
+  scrollbar-width: thin;
+  scrollbar-color: #16a34a #dcfce7;
+}
+
+.app-content .ant-table-wrapper .ant-table-content::-webkit-scrollbar {
+  height: 10px;
+}
+
+.app-content .ant-table-wrapper .ant-table-content::-webkit-scrollbar-thumb {
+  background: #16a34a;
+  border-radius: 999px;
+}
+
+.app-content .ant-table-wrapper .ant-table-content::-webkit-scrollbar-track {
+  background: #dcfce7;
+  border-radius: 999px;
+}
+
+/* Table header – dark green theme */
+.app-content .ant-table-thead > tr > th {
+  background: #14532d !important;
+  color: #f0fdf4 !important;
+  font-weight: 700;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid #166534 !important;
+  padding: 14px 16px !important;
+}
+
+/* Table body – subtle green shades, dark bold data */
+.app-content .ant-table-tbody > tr > td {
+  border-bottom: 1px solid #bbf7d0 !important;
+  padding: 15px 16px !important;
+  transition: background 0.2s ease;
+  font-weight: 700 !important;
+  font-size: 14px !important;
+  color: #111111 !important;
+}
+
+.app-content .ant-table-tbody > tr:nth-child(odd) > td {
+  background: #f0fdf4 !important;
+}
+
+.app-content .ant-table-tbody > tr:nth-child(even) > td {
+  background: #ecfdf5 !important;
+}
+
+.app-content .ant-table-tbody > tr:hover > td {
+  background: #dcfce7 !important;
+}
+
+.app-content .ant-table-tbody > tr:nth-child(even):hover > td {
+  background: #dcfce7 !important;
+}
+
+/* ProTable toolbar – green tint */
+.app-content .ant-pro-table .ant-pro-table-list-toolbar-container {
+  padding: 12px 16px;
+  background: linear-gradient(180deg, #ecfdf5 0%, #f0fdf4 100%);
+  border-bottom: 1px solid #bbf7d0;
+  border-radius: 14px 14px 0 0;
+}
+
+/* Forms – bold labels, visible input text (no white glare) */
+.app-content .ant-form-item-label > label {
+  color: #1e293b !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+}
+
+.app-content .ant-input,
+.app-content .ant-input-affix-wrapper,
+.app-content .ant-select-selector,
+.app-content .ant-picker {
+  border-radius: 8px !important;
+  border-color: #e2e8f0 !important;
+  background: #f8fafc !important;
+  font-weight: 600 !important;
+  font-size: 14px !important;
+  color: #1e293b !important;
+}
+
+.app-content .ant-select-selection-item,
+.app-content .ant-select-selection-placeholder {
+  font-weight: 600 !important;
+  color: #1e293b !important;
+}
+
+.app-content .ant-input:hover,
+.app-content .ant-input-affix-wrapper:hover,
+.app-content .ant-select-selector:hover,
+.app-content .ant-picker:hover {
+  border-color: #6366f1 !important;
+}
+
+.app-content .ant-input:focus,
+.app-content .ant-input-affix-wrapper-focused,
+.app-content .ant-select-focused .ant-select-selector,
+.app-content .ant-picker-focused {
+  border-color: #6366f1 !important;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15) !important;
+}
+
+/* Primary buttons – glow + click feedback */
+.app-content .ant-btn-primary {
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.app-content .ant-btn-primary:hover {
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.4);
+}
+
+.app-content .ant-btn-primary:active,
+.app-content .ant-btn:active {
+  transform: scale(0.98);
+}
+
+.app-content .ant-btn {
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+/* Pagination – bold text, theme color */
+.app-content .ant-pagination-item-active {
+  border-color: #16a34a !important;
+  background: rgba(22, 163, 74, 0.14) !important;
+}
+
+.app-content .ant-pagination-item-active a {
+  color: #14532d !important;
+  font-weight: 700 !important;
+}
+
+/* Modal/Drawer tables should follow same dark green table theme */
+.ant-modal .ant-table-thead > tr > th,
+.ant-drawer .ant-table-thead > tr > th {
+  background: #14532d !important;
+  color: #f0fdf4 !important;
+  border-bottom: 1px solid #166534 !important;
+}
+
+.ant-modal .ant-table-tbody > tr > td,
+.ant-drawer .ant-table-tbody > tr > td {
+  color: #111111 !important;
+  font-weight: 700 !important;
+}
+
+.app-content .ant-pagination-total-text {
+  font-weight: 600 !important;
+  color: #1e293b !important;
+  font-size: 14px !important;
+}
+
+/* Modals & drawers – soft background, bold text, no white */
+.ant-modal-content {
+  border-radius: 14px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  background: #f8fafc !important;
+}
+
+.ant-drawer-content-wrapper .ant-drawer-content {
+  border-radius: 14px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  background: #f8fafc !important;
+}
+
+.ant-drawer-body .ant-form-item-label > label,
+.ant-modal-body .ant-form-item-label > label {
+  font-weight: 600 !important;
+  color: #1e293b !important;
+}
+
+.ant-drawer-body .ant-input,
+.ant-drawer-body .ant-select-selector,
+.ant-modal-body .ant-input,
+.ant-modal-body .ant-select-selector {
+  font-weight: 600 !important;
+  color: #1e293b !important;
+  background: #fafbfc !important;
+}
+
+.ant-drawer-header {
+  border-bottom: 1px solid #e2e8f0;
+  background: #f1f5f9;
+}
+
+.ant-modal-header {
+  border-bottom: 1px solid #e2e8f0;
+  background: #f1f5f9;
+  border-radius: 14px 14px 0 0;
+}
+
+/* Page headings – used on Dashboard and consistent typography */
+/* Dashboard cards – colored left border for a modern look */
+.app-content .dashboard-card .ant-statistic-title {
+  color: #475569 !important;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.app-content .page-title {
+  margin: 0 0 8px 0;
+  font-size: 26px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.03em;
+}
+
+.app-content .page-subtitle {
+  color: #64748b;
+  margin: 0 0 28px 0;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Empty state – friendly when no data */
+.app-content .ant-table-placeholder .ant-empty,
+.app-content .ant-empty {
+  padding: 48px 24px;
+}
+
+.app-content .ant-empty-description {
+  color: #64748b !important;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.app-content .ant-empty-img-simple-path {
+  fill: #cbd5e1;
+}
+
+.app-content .ant-empty-img-simple-g {
+  stroke: #e2e8f0;
+}
